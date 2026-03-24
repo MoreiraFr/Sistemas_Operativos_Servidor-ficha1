@@ -1,0 +1,8 @@
+#!/bin/bash
+# Primeiro exercício
+
+num1=$1
+num2=$2
+soma=$((num1+num2))
+
+echo $soma
